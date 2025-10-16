@@ -1,50 +1,49 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# ProjectUIVR Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Static-First
+All functionality must work as static files without server-side dependencies; HTML, CSS, and JavaScript files should be self-contained; No backend services required for core functionality
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Mobile-Responsive
+All UI components must work on mobile, tablet, and desktop; Use responsive design patterns; Touch-friendly interface elements required
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Performance Standards
+Page load time under 3 seconds on 3G connection; Minimize JavaScript bundle size; Optimize images and assets for web delivery
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Browser Compatibility
+Support modern browsers (Chrome, Firefox, Safari, Edge - latest 2 versions); Progressive enhancement for older browsers; No Internet Explorer support required
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Accessibility
+Follow WCAG 2.1 AA guidelines; Keyboard navigation support; Screen reader compatibility; Proper semantic HTML structure
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Technology Stack
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+**Required Technologies**:
+- HTML5, CSS3, JavaScript (ES6+)
+- Static site generator (optional): Vite, Parcel, or similar
+- Package manager: npm or yarn
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+**Deployment**:
+- Static hosting compatible (GitHub Pages, Netlify, Vercel)
+- Build output must be standard static files
+- No server-side rendering dependencies
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Development Workflow
+
+**Quality Gates**:
+- All pages must validate as proper HTML5
+- CSS must be error-free and follow consistent naming
+- JavaScript must pass linting (ESLint recommended)
+- Manual testing on mobile and desktop required
+
+**File Organization**:
+- Separate folders for HTML, CSS, JavaScript, and assets
+- Clear naming conventions for files and folders
+- Documentation for setup and deployment process
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution defines the minimum standards for static web app development; All features must comply with static-first principle; Performance and accessibility standards are non-negotiable
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-10-15 | **Last Amended**: 2025-10-15
